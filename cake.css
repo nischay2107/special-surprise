@@ -1,0 +1,859 @@
+/* =========================================================
+   CAKE PAGE — CLEAN CSS
+   ========================================================= */
+
+/* ---------- RESET ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #183b8c 0%,
+      #102b72 38%,
+      #08183f 75%,
+      #050d25 100%
+    );
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   CAKE PAGE
+   ========================================================= */
+
+.cake-page,
+.cake-page body {
+  min-height: 100vh;
+}
+
+.cake-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* ---------- MAIN CAKE CONTAINER ---------- */
+
+.cake-page .cake-page,
+main.cake-page,
+.cake-page .cake-area {
+  position: relative;
+}
+
+
+/* =========================================================
+   STEP 3
+   ========================================================= */
+
+#cakeStep {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 55px 20px 70px;
+
+  text-align: center;
+
+  overflow: hidden;
+}
+
+
+/* Active step */
+
+#cakeStep.step.active {
+  display: flex;
+}
+
+
+/* =========================================================
+   CAKE AREA
+   ========================================================= */
+
+#cakeStep .cake-area {
+  position: relative;
+
+  width: min(620px, 90vw);
+  height: 390px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  margin-bottom: 15px;
+
+  z-index: 5;
+}
+
+
+/* =========================================================
+   CAKE
+   ========================================================= */
+
+#cakeStep .cake {
+  position: relative;
+
+  width: min(560px, 82vw);
+  height: 285px;
+
+  margin-top: 90px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+
+  z-index: 5;
+}
+
+
+/* ---------- CAKE TOP ---------- */
+
+#cakeStep .cake-top {
+  position: absolute;
+
+  left: 50%;
+  top: 0;
+
+  transform: translateX(-50%);
+
+  width: 72%;
+  height: 95px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #f8a9d0 0%,
+      #e985b7 100%
+    );
+
+  border-radius: 28px 28px 18px 18px;
+
+  box-shadow:
+    0 8px 0 rgba(173, 69, 128, 0.35),
+    0 15px 30px rgba(0, 0, 0, 0.18);
+
+  z-index: 8;
+}
+
+
+/* =========================================================
+   CAKE TIERS
+   ========================================================= */
+
+#cakeStep .cake-tier {
+  position: absolute;
+
+  left: 50%;
+  transform: translateX(-50%);
+
+  border-radius: 28px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #f39ac7 0%,
+      #df78ae 100%
+    );
+
+  box-shadow:
+    inset 0 -7px 0 rgba(178, 69, 129, 0.18),
+    0 8px 18px rgba(0, 0, 0, 0.15);
+
+  z-index: 6;
+}
+
+
+/* Bottom tier */
+
+#cakeStep .tier-3 {
+  bottom: 0;
+
+  width: 100%;
+  height: 110px;
+
+  border-radius: 32px;
+}
+
+
+/* Middle tier */
+
+#cakeStep .tier-2 {
+  bottom: 88px;
+
+  width: 88%;
+  height: 92px;
+
+  border-radius: 27px;
+}
+
+
+/* Top tier */
+
+#cakeStep .tier-1 {
+  bottom: 162px;
+
+  width: 75%;
+  height: 78px;
+
+  border-radius: 24px;
+}
+
+
+/* =========================================================
+   CANDLES
+   ========================================================= */
+
+#cakeStep .candle {
+  position: absolute;
+
+  width: 22px;
+  height: 78px;
+
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      #ffffff 0px,
+      #ffffff 9px,
+      #f1a3bd 9px,
+      #f1a3bd 18px
+    );
+
+  border-radius: 5px 5px 2px 2px;
+
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.15);
+
+  z-index: 20;
+}
+
+
+/* ---------- SIDE CANDLE POSITIONS ---------- */
+
+/*
+   These are deliberately close to the 21,
+   but they stay beside it rather than behind it.
+*/
+
+#cakeStep #candleLeft {
+  left: 25%;
+  top: -90px;
+}
+
+#cakeStep #candleRight {
+  right: 25%;
+  top: -90px;
+}
+
+
+/* =========================================================
+   NORMAL CANDLE FLAMES
+   ========================================================= */
+
+#cakeStep .flame {
+  position: absolute;
+
+  left: 50%;
+  top: -29px;
+
+  width: 19px;
+  height: 29px;
+
+  transform:
+    translateX(-50%)
+    scale(0);
+
+  transform-origin: bottom center;
+
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      ellipse at center bottom,
+      #ffffff 0%,
+      #fff36a 30%,
+      #ffb52f 62%,
+      #ff5a20 100%
+    );
+
+  border-radius:
+    50% 50% 45% 45%;
+
+  filter:
+    drop-shadow(0 0 8px #ffc52f)
+    drop-shadow(0 0 14px #ff9d20);
+
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+
+  pointer-events: none;
+}
+
+
+/* Flame ONLY after candle gets .lit */
+
+#cakeStep .candle.lit .flame {
+  opacity: 1;
+
+  transform:
+    translateX(-50%)
+    scale(1);
+
+  animation:
+    candleFlicker 0.45s ease-in-out infinite alternate;
+}
+
+
+@keyframes candleFlicker {
+
+  0% {
+    transform:
+      translateX(-50%)
+      scale(1)
+      rotate(-2deg);
+  }
+
+  100% {
+    transform:
+      translateX(-50%)
+      scale(1.12, 1.2)
+      rotate(2deg);
+  }
+}
+
+
+/* =========================================================
+   21 CANDLE
+   ========================================================= */
+
+#cakeStep .age-candle {
+  position: absolute;
+
+  left: 50%;
+  top: -150px;
+
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 25;
+}
+
+
+/* ---------- 21 ---------- */
+
+#cakeStep .age-candle span {
+  display: block;
+
+  font-size: clamp(62px, 8vw, 82px);
+
+  line-height: 1;
+
+  font-weight: 900;
+
+  letter-spacing: -5px;
+
+  color: #ffd95b;
+
+  text-shadow:
+    0 2px 0 #d59d27,
+    0 0 5px rgba(255, 232, 116, 0.8),
+    0 0 16px rgba(255, 198, 45, 0.8);
+
+  user-select: none;
+}
+
+
+/* =========================================================
+   21 FLAME
+   ========================================================= */
+
+#cakeStep .age-flame {
+  position: absolute;
+
+  left: 50%;
+  top: -29px;
+
+  width: 22px;
+  height: 31px;
+
+  transform:
+    translateX(-50%)
+    scale(0);
+
+  transform-origin: bottom center;
+
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      ellipse at center bottom,
+      #ffffff 0%,
+      #fff36a 30%,
+      #ffb52f 62%,
+      #ff5a20 100%
+    );
+
+  border-radius: 50%;
+
+  filter:
+    drop-shadow(0 0 8px #ffd13b)
+    drop-shadow(0 0 16px #ff9e20);
+
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+
+  pointer-events: none;
+}
+
+
+/* 21 flame after lighting */
+
+#cakeStep .age-candle.lit .age-flame {
+  opacity: 1;
+
+  transform:
+    translateX(-50%)
+    scale(1);
+
+  animation:
+    ageFlameFlicker 0.5s ease-in-out infinite alternate;
+}
+
+
+@keyframes ageFlameFlicker {
+
+  0% {
+    transform:
+      translateX(-50%)
+      scale(1)
+      rotate(-2deg);
+  }
+
+  100% {
+    transform:
+      translateX(-50%)
+      scale(1.15, 1.25)
+      rotate(2deg);
+  }
+}
+
+
+/* =========================================================
+   CAKE TITLE
+   ========================================================= */
+
+#cakeStep .cake-title {
+  position: relative;
+
+  margin-top: 5px;
+
+  font-size: clamp(34px, 5vw, 62px);
+
+  font-weight: 800;
+
+  line-height: 1.1;
+
+  color: #ffd9ee;
+
+  text-shadow:
+    0 0 8px rgba(255, 188, 224, 0.6),
+    0 0 20px rgba(255, 137, 197, 0.35);
+
+  z-index: 30;
+}
+
+
+/* =========================================================
+   SUBTITLE
+   ========================================================= */
+
+#cakeStep .cake-subtitle {
+  margin-top: 18px;
+
+  font-size: clamp(18px, 2.3vw, 25px);
+
+  color: #ffffff;
+
+  opacity: 0.95;
+
+  z-index: 30;
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+#cakeStep .cake-btn {
+  position: relative;
+
+  margin-top: 25px;
+
+  min-width: 250px;
+
+  padding: 15px 28px;
+
+  border: none;
+  border-radius: 40px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff9ec8,
+      #ef78b2
+    );
+
+  color: #ffffff;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(239, 102, 164, 0.3);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.3s ease;
+
+  z-index: 30;
+}
+
+
+#cakeStep .cake-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(239, 102, 164, 0.45);
+}
+
+
+#cakeStep .cake-btn:active {
+  transform: scale(0.97);
+}
+
+
+#cakeStep .cake-btn:disabled {
+  cursor: default;
+  opacity: 0.65;
+  transform: none;
+}
+
+
+/* =========================================================
+   INSTRUCTIONS
+   ========================================================= */
+
+#cakeStep .instruction {
+  position: relative;
+
+  margin-top: 25px;
+
+  width: min(650px, 90vw);
+
+  z-index: 30;
+
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+
+
+#cakeStep .instruction p {
+  font-size: clamp(17px, 2.2vw, 23px);
+
+  line-height: 1.7;
+
+  color: #ffffff;
+
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+
+#cakeStep .instruction span {
+  color: #ffd4e9;
+}
+
+
+/* =========================================================
+   HIDDEN
+   ========================================================= */
+
+#cakeStep .hidden {
+  display: none !important;
+}
+
+
+/* For elements that need a fade-in */
+
+#cakeStep .fade-in {
+  animation:
+    cakeFadeIn 0.6s ease forwards;
+}
+
+
+@keyframes cakeFadeIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================================
+   CUT AREA
+   ========================================================= */
+
+#cakeStep .cut-area {
+  position: relative;
+
+  width: min(650px, 90vw);
+  height: 100px;
+
+  margin-top: 20px;
+
+  z-index: 40;
+}
+
+
+/* =========================================================
+   KNIFE
+   ========================================================= */
+
+#cakeStep .knife {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-25deg);
+
+  font-size: 48px;
+
+  cursor: grab;
+
+  user-select: none;
+
+  z-index: 50;
+
+  filter:
+    drop-shadow(0 3px 5px rgba(0, 0, 0, 0.3));
+
+  transition:
+    transform 0.15s ease;
+}
+
+
+#cakeStep .knife:active {
+  cursor: grabbing;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-25deg)
+    scale(1.08);
+}
+
+
+/* =========================================================
+   CAKE CUT ANIMATION
+   ========================================================= */
+
+/* Cake splits after JS adds .cake-cut */
+
+#cakeStep .cake.cake-cut {
+  animation:
+    cakeCut 0.8s ease forwards;
+}
+
+
+@keyframes cakeCut {
+
+  0% {
+    transform: scale(1);
+  }
+
+  45% {
+    transform: scale(1.03);
+  }
+
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+
+/* Left/right cake pieces if JS creates them */
+
+#cakeStep .cake-piece-left,
+#cakeStep .cake-piece-right {
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease;
+}
+
+
+#cakeStep .cake-cut .cake-piece-left {
+  transform:
+    translateX(-35px)
+    rotate(-3deg);
+}
+
+
+#cakeStep .cake-cut .cake-piece-right {
+  transform:
+    translateX(35px)
+    rotate(3deg);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  #cakeStep {
+    padding-top: 35px;
+  }
+
+  #cakeStep .cake-area {
+    height: 330px;
+  }
+
+  #cakeStep .cake {
+    width: 88vw;
+    height: 240px;
+  }
+
+  #cakeStep .cake-top {
+    height: 78px;
+  }
+
+  #cakeStep .tier-3 {
+    height: 90px;
+  }
+
+  #cakeStep .tier-2 {
+    bottom: 70px;
+    height: 75px;
+  }
+
+  #cakeStep .tier-1 {
+    bottom: 130px;
+    height: 65px;
+  }
+
+  #cakeStep #candleLeft {
+    left: 22%;
+    top: -55px;
+  }
+
+  #cakeStep #candleRight {
+    right: 22%;
+    top: -55px;
+  }
+
+  #cakeStep .candle {
+    width: 19px;
+    height: 65px;
+  }
+
+  #cakeStep .age-candle {
+    top: -60px;
+  }
+
+  #cakeStep .age-candle span {
+    font-size: 62px;
+  }
+
+  #cakeStep .cake-title {
+    font-size: 35px;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 430px) {
+
+  #cakeStep {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  #cakeStep .cake-area {
+    height: 290px;
+  }
+
+  #cakeStep .cake {
+    width: 92vw;
+    height: 215px;
+  }
+
+  #cakeStep #candleLeft {
+    left: 19%;
+  }
+
+  #cakeStep #candleRight {
+    right: 19%;
+  }
+
+  #cakeStep .age-candle span {
+    font-size: 55px;
+  }
+
+  #cakeStep .cake-title {
+    font-size: 30px;
+  }
+
+  #cakeStep .cake-subtitle {
+    font-size: 17px;
+  }
+
+  #cakeStep .cake-btn {
+    min-width: 220px;
+    font-size: 15px;
+    padding: 13px 22px;
+  }
+}

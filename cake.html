@@ -1,0 +1,145 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Cake 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Decorations -->
+    <div id="decorations"></div>
+
+    <main class="cake-page">
+
+        <!-- STEP 1 -->
+        <section id="introStep" class="step active">
+            <div class="emoji">🎂✨</div>
+
+            <h1>Wanna Cut the Cake?</h1>
+
+            <p>
+                But first... let's make the place<br>
+                a little more special. 💕
+            </p>
+
+            <button id="decorateBtn">
+                Let's Decorate 🎀
+            </button>
+        </section>
+
+
+        <!-- STEP 2 -->
+        <section id="decorateStep" class="step">
+            <div class="emoji">🎈✨🌸</div>
+
+            <h1>Let's Decorate! 🎀</h1>
+
+            <p>
+                A birthday this special<br>
+                deserves a little decoration. 💗
+            </p>
+
+            <button id="bringCakeBtn">
+                Bring the Cake 🎂
+            </button>
+        </section>
+
+
+        <!-- STEP 3 -->
+        <section id="cakeStep" class="step">
+
+            <div class="cake-area">
+
+                <!-- Cake -->
+                <div id="cake" class="cake">
+
+                    <img
+                        id="cakeImage"
+                        src="cake.jpg"
+                        alt="Birthday Cake"
+                    >
+
+                    <!-- Cake slice copy -->
+                    <img
+                        id="cakeSlice"
+                        class="cake-slice"
+                        src="cake.jpg"
+                        alt=""
+                    >
+
+                    <!-- Candles -->
+                    <div class="candles">
+
+                        <!-- Left candle -->
+                        <div class="normal-candle candle-left candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <!-- 21 -->
+                        <div id="ageCandle" class="age-candle">
+                            <span>2</span>
+                            <span>1</span>
+
+                            <div class="age-flame flame"></div>
+                        </div>
+
+                        <!-- Right candle -->
+                        <div class="normal-candle candle-right candle">
+                            <div class="flame"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <h1>The Cake Is Here! 🎂</h1>
+
+            <p id="cakeMessage">
+                Make a wish... ✨🎂
+            </p>
+
+
+            <!-- Before lighting -->
+            <button id="lightBtn">
+                Light Up the Candles 🕯️
+            </button>
+
+
+            <!-- Candle instruction -->
+            <p id="blowText" class="hidden">
+                Tap the candles to blow them out... 🕯️💨<br>
+                <span>But leave the 21 candle glowing. 💗</span>
+            </p>
+
+
+            <!-- Cutting instruction -->
+            <p id="cutText" class="hidden">
+                Now cut the cake with the knife 🔪
+            </p>
+
+
+            <!-- Knife -->
+            <div id="knife" class="knife hidden">
+                🔪
+            </div>
+
+
+            <!-- Next -->
+            <button id="nextBtn" class="hidden">
+                Next 💕
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="cake.js"></script>
+    <script src="music.js"></script>
+
+</body>
+</html>

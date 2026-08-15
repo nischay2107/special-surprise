@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #241a45,
+            #10142f 55%,
+            #070b1c
+        );
+
+    color: white;
+
+    font-family: "Segoe UI", sans-serif;
+
+    overflow-x: hidden;
+}
+
+.letter-page {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+
+    padding: 55px 15px;
+
+    display: flex;
+    justify-content: center;
+}
+
+.letter-card {
+    width: 100%;
+    max-width: 850px;
+
+    padding: 45px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 170, 205, 0.25);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.35);
+
+    backdrop-filter: blur(10px);
+}
+
+.letter-icon {
+    text-align: center;
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+}
+
+h1 {
+    text-align: center;
+
+    color: #ff9fc8;
+
+    font-size: 42px;
+
+    margin-bottom: 35px;
+
+    text-shadow:
+        0 0 15px rgba(255, 159, 200, 0.3);
+}
+
+.letter-content {
+    font-size: 17px;
+
+    line-height: 1.85;
+
+    color: #f5edf2;
+}
+
+.letter-content h2 {
+    color: #ffb4d2;
+
+    margin-bottom: 25px;
+}
+
+.letter-content p {
+    margin-bottom: 22px;
+}
+
+.letter-content strong {
+    color: #ffb4d2;
+}
+
+.ending {
+    margin-top: 40px;
+
+    padding-top: 30px;
+
+    border-top:
+        1px solid rgba(255, 170, 205, 0.25);
+
+    text-align: center;
+}
+
+.ending h2 {
+    color: #ff9fc8;
+
+    margin-bottom: 15px;
+}
+
+.ending h3 {
+    color: #ffc2da;
+
+    margin-bottom: 20px;
+}
+
+.ending p {
+    color: #ffd1e2;
+}
+
+.ps {
+    margin-top: 25px;
+
+    font-style: italic;
+
+    opacity: 0.9;
+}
+
+button {
+    display: block;
+
+    margin: 40px auto 0;
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #ff91bd;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ff70aa;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.effects {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.effect {
+    position: absolute;
+
+    bottom: -40px;
+
+    opacity: 0;
+
+    animation: heartFloat linear forwards;
+}
+
+@keyframes heartFloat {
+
+    0% {
+        transform:
+            translateY(0)
+            scale(0.7);
+
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.6;
+    }
+
+    50% {
+        transform:
+            translateY(-50vh)
+            translateX(20px)
+            scale(1);
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            translateX(-20px)
+            scale(0.8);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .letter-page {
+        padding: 30px 12px;
+    }
+
+    .letter-card {
+        padding: 25px 20px;
+
+        border-radius: 20px;
+    }
+
+    .letter-icon {
+        font-size: 45px;
+    }
+
+    h1 {
+        font-size: 32px;
+
+        margin-bottom: 25px;
+    }
+
+    .letter-content {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .letter-content h2 {
+        font-size: 22px;
+    }
+
+    .ending h2 {
+        font-size: 21px;
+    }
+
+    .ending h3 {
+        font-size: 17px;
+    }
+}

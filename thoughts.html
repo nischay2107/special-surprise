@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>One Last Thing 💭</title>
+
+    <link rel="stylesheet" href="thoughts.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <main class="thought-page">
+
+        <h1>💭 One Last Thing...</h1>
+
+        <p class="question">
+            Okay, now it's your turn 😌
+        </p>
+
+        <h2>
+            What do you honestly think about me?
+        </h2>
+
+        <p class="honest">
+            ✍️ Write with your honest mind.
+            <br>
+            Good, bad, confusing... jo bhi mann mein aaye, just write it.
+        </p>
+
+        <p class="private">
+            No name or email required.
+            <br>
+            Your response will be sent to me 💌
+        </p>
+
+
+        <!-- RESPONSE FORM -->
+
+        <form
+    action="https://formspree.io/f/mljrlnkg"
+    method="POST"
+    id="thoughtForm"
+>
+
+            <textarea
+                name="response"
+                id="thought"
+                placeholder="Type whatever comes to your mind..."
+                required
+            ></textarea>
+
+            <button type="submit">
+                Submit Honestly 💌
+            </button>
+
+        </form>
+
+
+        <p id="successMessage" class="success-message">
+            Thank you for being honest 🫶✨
+        </p>
+
+
+        <button
+            id="nextButton"
+            class="next-button"
+            onclick="goToEnding()"
+        >
+            Okay, let's end thiss with thoda fun → 🐸😂
+        </button>
+
+    </main>
+
+
+    <script src="thoughts.js"></script>
+    <script src="music.js"></script>
+
+</body>
+
+</html>

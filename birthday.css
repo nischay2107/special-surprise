@@ -1,0 +1,281 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #182b58 0%,
+            #0b1735 55%,
+            #050c1d 100%
+        );
+
+    color: white;
+
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.container {
+    position: relative;
+
+    z-index: 2;
+
+    width: 90%;
+    max-width: 750px;
+
+    padding: 30px 20px;
+
+    animation: appear 1.3s ease;
+}
+
+
+/* =========================
+   CAKE
+========================= */
+
+.cake {
+    font-size: 90px;
+
+    margin-bottom: 15px;
+
+    animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+    margin: 10px 0;
+
+    font-size: 48px;
+
+    color: #ff91b5;
+
+    text-shadow:
+        0 0 10px rgba(255, 145, 181, 0.5),
+        0 0 25px rgba(255, 145, 181, 0.25);
+}
+
+.name {
+    margin-top: 10px;
+    margin-bottom: 30px;
+
+    font-size: 22px;
+
+    color: #ffdce8;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message-box {
+    min-height: 160px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#typing {
+    font-size: 21px;
+
+    line-height: 1.8;
+
+    color: #f7edf2;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+#nextBtn {
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 14px 32px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ff8fb5;
+
+    color: white;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 20px rgba(255, 143, 181, 0.3);
+
+    transition: 0.3s ease;
+}
+
+#nextBtn:hover {
+    background: #ff70a4;
+
+    transform: scale(1.07);
+
+    box-shadow:
+        0 8px 25px rgba(255, 143, 181, 0.5);
+}
+
+#nextBtn:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================
+   BALLOONS & SPARKLES
+========================= */
+
+.effects {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.effect {
+    position: absolute;
+
+    top: -80px;
+
+    animation:
+        balloonFloat linear forwards;
+
+    opacity: 0.9;
+}
+
+@keyframes balloonFloat {
+
+    0% {
+        transform:
+            translateY(-80px)
+            translateX(0)
+            rotate(-5deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    50% {
+        transform:
+            translateY(50vh)
+            translateX(25px)
+            rotate(5deg);
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            translateX(-25px)
+            rotate(-5deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   PAGE APPEAR
+========================= */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .cake {
+        font-size: 70px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .name {
+        font-size: 18px;
+    }
+
+    #typing {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    #nextBtn {
+        font-size: 16px;
+
+        padding: 12px 27px;
+    }
+}
