@@ -207,6 +207,6 @@ emojis.forEach(function (emoji) {
 
 nextButton.addEventListener("click", function () {
 
-    window.location.href = "letter.html";
+    window.location.href = "story.html";
 
 });
