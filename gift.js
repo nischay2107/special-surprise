@@ -172,7 +172,7 @@ emojis.forEach(function (emoji) {
 
             emojiMessage.classList.remove("show");
 
-        }, 8000);
+        }, 7000);
 
 
         /* --------------------------------
