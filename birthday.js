@@ -48,7 +48,7 @@ function typeWriter() {
 
 function goNext() {
 
-    window.location.href = "cake.html";
+    window.location.href = "gift.html";
 
 }
 
